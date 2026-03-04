@@ -13,7 +13,7 @@ async function sendMessage(code, email) {
 
     await transporter.sendMail({
       subject: "Lesson",
-      from: "ijumanazarov631@gmail.com",
+      from: "murodking30@gmail.com",
       to: email,
       text: `
 <!DOCTYPE html>
