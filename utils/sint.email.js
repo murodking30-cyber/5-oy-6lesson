@@ -6,7 +6,7 @@ async function sendMessage(code, email) {
     const transporter = nodemailer.createTransport({
       service: "gmail",
       auth: {
-        user: "ijumanazarov631@gmail.com",
+        user: "murdking30@gmail.com",
         pass: process.env.GOOGLE_PASS
       }
     })
